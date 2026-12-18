@@ -1,0 +1,27 @@
+{
+  "name": "inventory-management-system",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "pretest": "npm run build",
+    "test": "node --test",
+    "build": "vite build",
+    "dev": "vite build && node server.mjs",
+    "reset-admin": "node reset-admin.mjs",
+    "lint": "prettier --check *.mjs *.js *.css *.html"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.0"
+  }
+}
